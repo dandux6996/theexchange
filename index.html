@@ -198,7 +198,7 @@ footer{border-top:1px solid var(--border);padding:36px clamp(24px,5vw,80px);disp
 .beat-body{font-family:'Cormorant Garamond',serif;font-size:clamp(13px,1.6vw,17px);font-weight:300;color:var(--text);line-height:1.75;margin-bottom:13px;max-width:490px;}
 .beat-protein{font-family:'Jost',sans-serif;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--text-muted);margin-bottom:13px;display:flex;flex-direction:column;gap:3px;}
 .beat-protein b{color:var(--brown);font-weight:500;}
-.beat-price{display:inline-block;font-family:'Jost',sans-serif;font-size:11px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:var(--brown);background:rgba(201,152,90,0.16);border:1px solid rgba(201,152,90,0.4);padding:6px 14px;border-radius:4px;}
+.beat-price{display:block;font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:700;color:var(--brown-dark);}
 @media(max-width:780px){
   .beat-inner{grid-template-columns:1fr;text-align:center;gap:20px;}
   .beat-text{text-align:center;}
@@ -211,7 +211,7 @@ footer{border-top:1px solid var(--border);padding:36px clamp(24px,5vw,80px);disp
 .sets-beat-inner .home-section-label{justify-content:center;margin-bottom:clamp(4px,1vh,10px);}
 .sets-beat-title{font-family:'Cormorant Garamond',serif;font-size:clamp(22px,3.4vw,38px);font-weight:400;color:var(--brown-dark);margin-bottom:clamp(4px,1vh,8px);}
 .sets-beat-sub{font-family:'Jost',sans-serif;font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--brown);margin-bottom:clamp(16px,3.5vh,36px);}
-.sets-beat-cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;max-width:860px;margin:0 auto;align-items:stretch;}
+.sets-beat-cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:620px;margin:0 auto;align-items:stretch;}
 .sets-beat-cards .set-card{padding:clamp(16px,3vh,32px) clamp(14px,2vw,28px);display:flex;flex-direction:column;}
 .sets-beat-cards .set-courses{flex:1;}
 .sets-beat-cards .set-price{margin-top:auto;}
@@ -453,28 +453,6 @@ body.splash-lock{overflow:hidden;}
     <div class="menu-scroll-hint">Scroll to begin</div>
   </div>
 
-  <!-- COURSE 1: Sets Intro -->
-  <div class="course-pin" data-course="sets" data-beats="1">
-    <div class="course-pin-sticky">
-      <div class="course-pin-bg" style="background:var(--cream);"></div>
-      <div class="beat-stack">
-        <div class="beat-slide is-active" data-beat="0">
-          <div class="sets-beat-inner">
-            <div class="home-section-label" style="justify-content:center;display:flex;">Exchange Sets</div>
-            <h2 class="sets-beat-title">Choose Your Exchange</h2>
-            <div class="sets-beat-sub">Three courses. One conversation.</div>
-            <div class="sets-beat-cards">
-              <div class="set-card"><span class="set-tag" style="color:var(--text-muted)">Two Course</span><div class="set-name" style="color:var(--brown-dark)">Short Exchange</div><div class="set-courses">Starter + Main Course <em>or</em> Main Course + Dessert</div><div class="set-price" style="font-size:20px;font-weight:500;letter-spacing:1px;color:var(--brown);background:rgba(201,152,90,0.16);border:1px solid rgba(201,152,90,0.4);border-radius:4px;padding:8px 10px;display:inline-block;">Price TBD</div></div>
-              <div class="set-card featured"><span class="set-tag">&#9733; Most Popular</span><div class="set-name">Full Exchange</div><div class="set-courses">Soup <em>or</em> Starter &middot; Main Course &middot; Dessert</div><div class="set-price" style="font-size:20px;font-weight:500;letter-spacing:1px;color:var(--gold-light);background:rgba(201,152,90,0.18);border:1px solid rgba(201,152,90,0.5);border-radius:4px;padding:8px 10px;display:inline-block;">Price TBD</div></div>
-              <div class="set-card" style="border-color:var(--gold);"><span class="set-tag" style="color:var(--gold)">&#10022; Four Course</span><div class="set-name" style="color:var(--brown-dark)">Grand Exchange</div><div class="set-courses">Soup &middot; Starter &middot; Main Course &middot; Dessert</div><div class="set-price" style="font-size:20px;font-weight:500;letter-spacing:1px;color:var(--brown);background:rgba(201,152,90,0.16);border:1px solid rgba(201,152,90,0.4);border-radius:4px;padding:8px 10px;display:inline-block;">Price TBD</div></div>
-            </div>
-            <p class="sets-alacarte">&Agrave; la carte: Soups, Starters, Main Courses and Desserts. Prices TBD.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <!-- ── COURSE 2: Soup (1 beat) ── -->
   <div class="course-pin" data-course="soup" data-beats="1">
     <div class="course-pin-sticky">
@@ -494,6 +472,7 @@ body.splash-lock{overflow:hidden;}
               <div class="beat-subtitle">French Onion Soup &times; Chettinad Rasam</div>
               <p class="beat-body">France meets Chettinad (Karaikudi). The slow-caramelised onions and mozzarella-laden cro&ucirc;ton of a French onion soup, poured over my mother&rsquo;s peppery Karaikudi rasam. The form is French; the soul is Chettinad.</p>
               <div class="beat-protein"><span>Veg: <b>Vegetable broth</b></span><span>Non-veg: <b>Chicken broth</b></span></div>
+              <div class="beat-price">375</div>
             </div>
           </div>
         </div>
@@ -524,7 +503,8 @@ body.splash-lock{overflow:hidden;}
               <h3 class="beat-title">Milagu Summer Rolls</h3>
               <div class="beat-subtitle">Vietnamese G&#7887;i Cu&#7889;n &times; Kongunadu Milagu Fry</div>
               <p class="beat-body">Translucent rice paper wrapped around crisp lettuce, fresh herbs and a fiery black pepper fry.</p>
-              <div class="beat-protein"><span>Veg: <b>Button mushroom</b></span><span>Non-veg: <b>Chicken</b></span></div>
+              <div class="beat-protein"><span>Veg: <b>Mushroom</b></span><span>Non-veg: <b>Chicken</b></span></div>
+              <div class="beat-price">375</div>
             </div>
           </div>
         </div>
@@ -541,6 +521,7 @@ body.splash-lock{overflow:hidden;}
               <div class="beat-subtitle">Argentine Empanada &times; Pallipalayam (Namakkal)</div>
               <p class="beat-body">Argentina meets Namakkal. The golden, hand-crimped pastry of an Argentine empanada, sealed around a coconut-flecked, red-chilli Pallipalayam fry from the Namakkal belt. The shell is South American; the filling is pure Kongu.</p>
               <div class="beat-protein"><span>Veg: <b>Paneer</b></span><span>Non-veg: <b>Chicken</b></span></div>
+              <div class="beat-price">375</div>
             </div>
           </div>
         </div>
@@ -557,6 +538,7 @@ body.splash-lock{overflow:hidden;}
               <div class="beat-subtitle">Indonesian Gepuk &times; Madras Chicken 65</div>
               <p class="beat-body">Indonesia meets Madras (Chennai). Javanese gepuk, sweet, smashed and deep-fried, tossed in the fiery, curry-leaf spice of a classic Madras Chicken 65. Smashed the Indonesian way, spiced the Chennai way.</p>
               <div class="beat-protein"><span>Veg: <b>Oyster mushroom</b></span><span>Non-veg: <b>Chicken</b></span></div>
+              <div class="beat-price">375</div>
             </div>
           </div>
         </div>
@@ -565,7 +547,7 @@ body.splash-lock{overflow:hidden;}
   </div>
 
   <!-- ── COURSE 4: Main Course (4 beats) ── -->
-  <div class="course-pin" data-course="main" data-beats="4">
+  <div class="course-pin" data-course="main" data-beats="3">
     <div class="course-pin-sticky">
       <div class="course-pin-bg" style="background:linear-gradient(160deg,#F7F2E8,#E8DAB8);"></div>
       <div class="course-eyebrow">
@@ -575,42 +557,26 @@ body.splash-lock{overflow:hidden;}
         <div class="course-progress-dot active" data-dot="0"></div>
         <div class="course-progress-dot" data-dot="1"></div>
         <div class="course-progress-dot" data-dot="2"></div>
-        <div class="course-progress-dot" data-dot="3"></div>
       </div>
       <div class="beat-stack">
         <div class="beat-slide is-active" data-beat="0">
           <div class="beat-inner">
             <div class="beat-media">
-              <div class="beat-media-fallback" style="background:linear-gradient(140deg,#1C1005,#5C3810 60%,#8B5C28);"></div>
-              <!-- IMAGE FILE: arisi-burger.jpg -->
-              <img src="arisi-burger.jpg" alt="Arisi Burger" onerror="this.style.display='none'">
+              <div class="beat-media-fallback" style="background:linear-gradient(140deg,#241528,#4A2A55 60%,#6A4078);"></div>
+              <!-- IMAGE FILE: thanni-kuzhambu-ramyeon.jpg -->
+              <img src="thanni-kuzhambu-ramyeon.jpg" alt="Thanni Kuzhambu Khao Soi" onerror="this.style.display='none'">
             </div>
             <div class="beat-text">
               <div class="beat-veg"><span class="veg-mark v"><i></i>Veg</span><span class="veg-mark nv"><i></i>Non-veg</span></div>
-              <h3 class="beat-title">Arisi Burger</h3>
-              <div class="beat-subtitle">Japanese Rice Burger &times; Mangalore</div>
-              <p class="beat-body">Japan meets Mangalore. Compressed rice buns, the Japanese arisi (rice) format, holding my mother&rsquo;s signature chicken fry, or a coastal Mangalorean prawn or paneer ghee roast. The bun is the constant; Amma&rsquo;s fry and the ghee roast inside are what change.</p>
-              <div class="beat-protein"><span>Veg: <b>Paneer ghee roast</b></span><span>Non-veg: <b>Mom&rsquo;s signature chicken or prawn ghee roast</b></span></div>
+              <h3 class="beat-title">Thanni Kuzhambu Khao Soi</h3>
+              <div class="beat-subtitle">Thai Khao Soi &times; Erode Thanni Kuzhambu</div>
+              <p class="beat-body">Thailand meets Erode. Northern Thai khao soi, soft egg noodles crowned with a crisp-fried nest, served in a light, tamarind-bright Erode thanni kuzhambu instead of the usual curry broth. The crunch of Chiang Mai, the tang of Kongu country.</p>
+              <div class="beat-protein"><span>Veg: <b>Paneer</b></span><span>Non-veg: <b>Chicken</b></span></div>
+              <div class="beat-price">525</div>
             </div>
           </div>
         </div>
         <div class="beat-slide" data-beat="1">
-          <div class="beat-inner">
-            <div class="beat-media">
-              <div class="beat-media-fallback" style="background:linear-gradient(140deg,#241528,#4A2A55 60%,#6A4078);"></div>
-              <!-- IMAGE FILE: thanni-kuzhambu-ramyeon.jpg -->
-              <img src="thanni-kuzhambu-ramyeon.jpg" alt="Thanni Kuzhambu Ramyeon" onerror="this.style.display='none'">
-            </div>
-            <div class="beat-text">
-              <div class="beat-veg"><span class="veg-mark v"><i></i>Veg</span><span class="veg-mark nv"><i></i>Non-veg</span></div>
-              <h3 class="beat-title">Thanni Kuzhambu Ramyeon</h3>
-              <div class="beat-subtitle">Korean Ramyeon &times; Erode Thanni Kuzhambu</div>
-              <p class="beat-body">Korea meets Erode. Springy Korean ramyeon noodles in a light, tamarind-bright Erode thanni kuzhambu. The pull of Korean noodles, the tang of a Kongu-country gravy.</p>
-              <div class="beat-protein"><span>Veg: <b>Paneer</b></span><span>Non-veg: <b>Chicken</b></span></div>
-            </div>
-          </div>
-        </div>
-        <div class="beat-slide" data-beat="2">
           <div class="beat-inner">
             <div class="beat-media">
               <div class="beat-media-fallback" style="background:linear-gradient(140deg,#3A0A05,#8B1A10 60%,#B03020);"></div>
@@ -622,11 +588,12 @@ body.splash-lock{overflow:hidden;}
               <h3 class="beat-title">Quesa Birria</h3>
               <div class="beat-subtitle">Mexican Quesabirria &times; Madurai Salna</div>
               <p class="beat-body">Mexico meets Madurai. Cheese-crisped birria tacos, stuffed and served with Madurai salna, the fiery street-side gravy standing in for the consomm&eacute;, both as the filling and the dip. Birria in form, Madurai in soul.</p>
-              <div class="beat-protein"><span>Veg: <b>Oyster mushroom</b></span><span>Non-veg: <b>Chicken</b></span></div>
+              <div class="beat-protein"><span>Veg: <b>Mushroom</b></span><span>Non-veg: <b>Chicken</b></span></div>
+              <div class="beat-price">525</div>
             </div>
           </div>
         </div>
-        <div class="beat-slide" data-beat="3">
+        <div class="beat-slide" data-beat="2">
           <div class="beat-inner">
             <div class="beat-media">
               <div class="beat-media-fallback" style="background:linear-gradient(140deg,#241000,#6A3208 60%,#9A5418);"></div>
@@ -639,6 +606,7 @@ body.splash-lock{overflow:hidden;}
               <div class="beat-subtitle">American Chicken &amp; Waffles &times; Hyderabad</div>
               <p class="beat-body">America meets Hyderabad. The Southern-American comfort of a crisp fry on a warm waffle, marinated in the deep, aromatic spice of a Hyderabadi kitchen. Sweet, savoury, and unmistakably Deccan.</p>
               <div class="beat-protein"><span>Veg: <b>Oyster mushroom</b></span><span>Non-veg: <b>Chicken</b></span></div>
+              <div class="beat-price">525</div>
             </div>
           </div>
         </div>
@@ -668,6 +636,7 @@ body.splash-lock{overflow:hidden;}
               <h3 class="beat-title">Gulab Jamun Churros</h3>
               <div class="beat-subtitle">Spanish Churros &times; Kumbakonam Gulab Jamun</div>
               <p class="beat-body">Spain meets Kumbakonam. Everything you love about a syrup-soaked gulab jamun, piped into the ridges of a Spanish churro. Crisp outside, molten and rose-sweet within.</p>
+              <div class="beat-price">375</div>
             </div>
           </div>
         </div>
@@ -683,6 +652,7 @@ body.splash-lock{overflow:hidden;}
               <h3 class="beat-title">Nei Urundai Rocher</h3>
               <div class="beat-subtitle">Italian Ferrero Rocher &times; Tamil Nei Urundai</div>
               <p class="beat-body">Italy meets Tamil Nadu. The indulgence of an Italian Ferrero Rocher, built around my mother&rsquo;s nei urundai: a ghee-roasted gram ball with a whole cashew at its heart, sealed in Nutella sauce and crusted with roasted cashews. The form is Italian; the soul is Tamil.</p>
+              <div class="beat-price">375</div>
             </div>
           </div>
         </div>
@@ -692,12 +662,34 @@ body.splash-lock{overflow:hidden;}
 
 
   <!-- Closing beat -->
+  <!-- FINAL: Exchange Sets -->
+  <div class="course-pin" data-course="sets" data-beats="1">
+    <div class="course-pin-sticky">
+      <div class="course-pin-bg" style="background:var(--cream);"></div>
+      <div class="beat-stack">
+        <div class="beat-slide is-active" data-beat="0">
+          <div class="sets-beat-inner">
+            <div class="home-section-label" style="justify-content:center;display:flex;">Exchange Sets</div>
+            <h2 class="sets-beat-title">Choose Your Exchange</h2>
+            <div class="sets-beat-sub">Three or four courses. One conversation.</div>
+            <div class="sets-beat-cards">
+              <div class="set-card featured"><span class="set-tag">&#9733; Chef Recommends</span><div class="set-name">Full Exchange</div><div class="set-courses">Three Course<br>Soup <em>or</em> Starter &middot; Main Course &middot; Dessert</div><div class="set-price" style="font-size:20px;font-weight:500;letter-spacing:1px;padding:8px 10px;display:inline-block;border-radius:4px;color:var(--gold-light);background:rgba(201,152,90,0.18);border:1px solid rgba(201,152,90,0.5);">1,100<small style="display:block;font-size:10px;letter-spacing:2px;text-transform:uppercase;opacity:0.75;margin-top:2px;">per guest</small></div></div>
+              <div class="set-card" style="border-color:var(--gold);"><span class="set-tag" style="color:var(--gold)">&#10022; Four Course</span><div class="set-name" style="color:var(--brown-dark)">Grand Exchange</div><div class="set-courses">Soup &middot; Starter &middot; Main Course &middot; Dessert</div><div class="set-price" style="font-size:20px;font-weight:500;letter-spacing:1px;padding:8px 10px;display:inline-block;border-radius:4px;color:var(--brown);background:rgba(201,152,90,0.16);border:1px solid rgba(201,152,90,0.4);">1,300<small style="display:block;font-size:10px;letter-spacing:2px;text-transform:uppercase;opacity:0.75;margin-top:2px;">per guest</small></div></div>
+            </div>
+            <p class="sets-alacarte"><span class="sets-gst">Prices exclusive of 5% GST.</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <div class="menu-bottom-cta">
     <div class="mom-beat-inner">
       <blockquote>&ldquo;Every dish on this menu starts with my mother&rsquo;s recipe. Not inspired by it. Not a reinterpretation of it. Her actual recipe, the one she cooked in our kitchen for as long as I can remember. We give it a new form. We never touch the soul.&rdquo;</blockquote>
       <p>Founder, The Exchange</p>
     </div>
   </div>
+
 
 </div>
 </section>
@@ -844,7 +836,7 @@ body.splash-lock{overflow:hidden;}
 <footer>
   <div class="footer-brand">The Exchange</div>
   <div class="footer-info">
-    <strong>Everyday 5&ndash;11 PM</strong><br>
+    <strong>Everyday 6&ndash;11 PM</strong><br>
     Old, 3A, Second Main Rd, opp. Nilgiris<br>
     Kasturba Nagar, Adyar, Chennai 600020
   </div>
