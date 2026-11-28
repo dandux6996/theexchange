@@ -709,7 +709,7 @@ body.splash-lock{overflow:hidden;}
           <circle cx="100" cy="124" r="8" fill="#7B4F2E"/>
         </svg>
       <h1 class="inv-title">Who came to mind tonight?</h1>
-      <p class="inv-lede">Send them a seat at The Exchange. They get 10% off their first visit.</p>
+      <p class="inv-lede">Send them a seat at The Exchange. They get a free dessert on their first visit.</p>
     </div>
 
     <div class="inv-card" id="inv-form">
@@ -846,7 +846,7 @@ body.splash-lock{overflow:hidden;}
 /* ── Site settings: change these when ready ── */
 var RESERVATION_URL='https://bookings.airmenus.in/theexchange/order';                 /* booking website for both "click here" links */
 var INVITE_BOOKING_NUMBER='919488950001'; /* WhatsApp Business number, country code first, no + */
-var INVITE_OFFER='10% off your first visit';
+var INVITE_OFFER='a free dessert on your first visit';
 document.querySelectorAll('.reservation-link').forEach(function(a){a.href=RESERVATION_URL;if(RESERVATION_URL!=='#'){a.target='_blank';a.rel='noopener';}});
 var ROUTES={home:'home',menu:'menu',reserve:'reservations',reservations:'reservations',csr:'csr','our-exchange':'csr',invite:'invite',referral:'invite'};
 var TAB_HASH={home:'home',menu:'menu',reservations:'reserve',csr:'csr',invite:'invite'};
@@ -921,7 +921,7 @@ if(document.getElementById('tab-menu') && document.getElementById('tab-menu').cl
     var name=cleanName(),note=noteEl.value.trim(),c=code(),parts=[];
     if(note)parts.push(note);
     parts.push('I just had dinner at The Exchange in Adyar and thought of you. It’s a small place where the food starts the conversation.');
-    parts.push('Here’s '+INVITE_OFFER+', given when you dine with us. Book a table here:\n'+RESERVATION_URL+(name?'\n\nOr book on WhatsApp:\n'+bookingLink(name):''));
+    parts.push('Here’s '+INVITE_OFFER+'. Book a table here:\n'+RESERVATION_URL+(name?'\n\nOr book on WhatsApp:\n'+bookingLink(name):''));
     if(name)parts.push('From '+name);
     return parts.join('\n\n');
   }
